@@ -139,7 +139,7 @@
           "name": "Does geotagging reduce photo quality?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Adding or changing EXIF metadata does not change the photo&apos;s pixels. The image itself stays exactly as it was; only the hidden data block is updated."
+            "text": "The file is re-saved as a JPEG at quality 0.95, so the pixels are re-encoded — for most photos the change is not visible, but it is not a lossless edit. PNG, WebP, and TIFF files are converted to JPEG. Keep your original file if you need the untouched original."
           }
         },
         {
@@ -410,7 +410,7 @@
 </div>
 <div class="space-y-2">
 <h3 class="font-display text-xl font-bold text-primary">Does geotagging reduce photo quality?</h3>
-<p class="text-on-surface-variant leading-relaxed">No. Adding or changing EXIF metadata does not change the photo&apos;s pixels. The image itself stays exactly as it was; only the hidden data block is updated.</p>
+<p class="text-on-surface-variant leading-relaxed">The file is re-saved as a JPEG at quality 0.95, so the pixels are re-encoded — for most photos the change is not visible, but it is not a lossless edit. PNG, WebP, and TIFF files are converted to JPEG. Keep your original file if you need the untouched original.</p>
 </div>
 <div class="space-y-2">
 <h3 class="font-display text-xl font-bold text-primary">Can I geotag a photo that was taken without location?</h3>

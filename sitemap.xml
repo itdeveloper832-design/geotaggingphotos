@@ -149,4 +149,19 @@
         <lastmod>2026-10-30</lastmod>
         <changefreq>monthly</changefreq>
     </url>
+    <url>
+        <loc>https://www.geotaggingphotos.com/de/fotos-geotaggen</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+    </url>
+    <url>
+        <loc>https://www.geotaggingphotos.com/pt/geotag-fotos-online</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+    </url>
+    <url>
+        <loc>https://www.geotaggingphotos.com/tr/fotografa-konum-ekleme</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+    </url>
 </urlset>

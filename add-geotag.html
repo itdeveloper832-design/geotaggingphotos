@@ -13,7 +13,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Add GPS Coordinates to Photos Online Free — Geotag Tool</title>
-<meta content="Add GPS coordinates to photos online for free. Set, edit, or replace latitude, longitude, and EXIF metadata with interactive map pin placement in your browser." name="description"/>
+<meta content="Add GPS coordinates to photos online for free. Set, edit, or replace latitude, longitude, and EXIF metadata with an interactive map pin in your browser." name="description"/>
 <link rel="canonical" href="https://www.geotaggingphotos.com/add-geotag"/>
 <link rel="icon" type="image/png" href="/geotaggingphotos.png" />
 <link rel="shortcut icon" type="image/png" href="/geotaggingphotos.png" />
@@ -25,12 +25,12 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="GeoTaggingPhotos.com" />
 <meta property="og:title" content="Add GPS Coordinates to Photos Online Free — Geotag Tool" />
-<meta property="og:description" content="Add GPS coordinates to photos online for free. Set, edit, or replace latitude, longitude, and EXIF metadata with interactive map pin placement in your browser." />
+<meta property="og:description" content="Add GPS coordinates to photos online for free. Set, edit, or replace latitude, longitude, and EXIF metadata with an interactive map pin in your browser." />
 <meta property="og:url" content="https://www.geotaggingphotos.com/add-geotag" />
 <meta property="og:image" content="https://www.geotaggingphotos.com/geotaggingphotos.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Add GPS Coordinates to Photos Online Free — Geotag Tool" />
-<meta name="twitter:description" content="Add GPS coordinates to photos online for free. Set, edit, or replace latitude, longitude, and EXIF metadata with interactive map pin placement in your browser." />
+<meta name="twitter:description" content="Add GPS coordinates to photos online for free. Set, edit, or replace latitude, longitude, and EXIF metadata with an interactive map pin in your browser." />
 <meta name="twitter:image" content="https://www.geotaggingphotos.com/geotaggingphotos.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -117,7 +117,7 @@
           "name": "Does adding GPS coordinates reduce photo quality?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The tool directly updates the EXIF metadata segments in your photo's binary structure without recompressing or degrading the original image pixels."
+            "text": "The file is re-saved as a JPEG at quality 0.95, so the pixels are re-encoded — for most photos the change is not visible, but it is not a lossless edit. PNG, WebP, and TIFF files are converted to JPEG, and transparency is lost. Keep your original file if you need the untouched original."
           }
         },
         {
@@ -134,6 +134,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. All metadata editing and EXIF processing occurs 100% locally in your browser session. No photos or location coordinates are uploaded to external servers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I add GPS to a photo that was already taken?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Upload the photo, drop the map pin or enter coordinates, and download the updated file. The tool can add location to photo files taken without GPS, and it can also replace wrong coordinates or remove the location entirely."
           }
         }
       ]
@@ -616,7 +624,7 @@
             </span>
             <h2 class="font-display text-2xl md:text-3xl font-bold text-primary">How to Add GPS Coordinates to Photos Online</h2>
             <p class="text-on-surface-variant text-base leading-relaxed">
-                Photo geotagging is the process of embedding geographic coordinates—specifically latitude, longitude, and altitude—directly into digital photos and image files. Whether you captured photographs with a DSLR or mirrorless camera that lacks built-in GPS hardware, or you need to add location metadata to images for mapping, real estate, and project documentation, our free online photo geotagging tool makes the process instant and effortless:
+                Photo geotagging is the process of embedding geographic coordinates—specifically latitude, longitude, and altitude—directly into digital photos and image files. Whether you captured photographs with a DSLR or mirrorless camera that lacks built-in GPS hardware, or you need to add location metadata to images for mapping, real estate, and project documentation, our free online photo geotagging tool lets you add GPS to a photo, add GPS to photos one at a time, edit photo GPS data, or replace photo GPS coordinates in seconds:
             </p>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
                 <div class="glass-card p-6 rounded-2xl border border-outline-variant/30 space-y-3">
@@ -632,7 +640,7 @@
                 <div class="glass-card p-6 rounded-2xl border border-outline-variant/30 space-y-3">
                     <div class="w-10 h-10 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center font-bold text-lg">3</div>
                     <h3 class="font-bold text-primary text-base">Save &amp; Download Geotagged Photo</h3>
-                    <p class="text-sm text-on-surface-variant leading-relaxed">Click "Add Coordinates to Photo" and then "Download Photo". Your updated image is generated instantly with the new EXIF GPS tags embedded without quality degradation.</p>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">Click "Add Coordinates to Photo" and then "Download Photo". Your updated image is generated instantly with the new EXIF GPS tags embedded. The file is re-saved as a JPEG at quality 0.95, so the pixels are re-encoded.</p>
                 </div>
             </div>
         </div>
@@ -722,7 +730,7 @@
 
                 <div class="glass-card p-6 rounded-2xl border border-outline-variant/30 space-y-2">
                     <h3 class="font-bold text-primary text-base">Does adding GPS coordinates reduce photo quality?</h3>
-                    <p class="text-sm text-on-surface-variant leading-relaxed">No. The tool directly updates the EXIF metadata segments in your photo's binary structure without recompressing or degrading the original image pixels.</p>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">The file is re-saved as a JPEG at quality 0.95, so the pixels are re-encoded — for most photos the change is not visible, but it is not a lossless edit. PNG, WebP, and TIFF files are converted to JPEG, and transparency is lost. Keep your original file if you need the untouched original.</p>
                 </div>
 
                 <div class="glass-card p-6 rounded-2xl border border-outline-variant/30 space-y-2">
@@ -733,6 +741,12 @@
                 <div class="glass-card p-6 rounded-2xl border border-outline-variant/30 space-y-2">
                     <h3 class="font-bold text-primary text-base">Is it safe to geotag sensitive photos online?</h3>
                     <p class="text-sm text-on-surface-variant leading-relaxed">Yes. All metadata editing and EXIF processing occurs 100% locally in your browser session. No photos or location coordinates are uploaded to external servers.</p>
+                </div>
+
+
+                <div class="glass-card p-6 rounded-2xl border border-outline-variant/30 space-y-2">
+                    <h3 class="font-bold text-primary text-base">Can I add GPS to a photo that was already taken?</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">Yes. Upload the photo, drop the map pin or enter coordinates, and download the updated file. The tool can add location to photo files taken without GPS, and it can also replace wrong coordinates or remove the location entirely.</p>
                 </div>
             </div>
         </div>
